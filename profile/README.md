@@ -1,6 +1,6 @@
 # 川农信工院复习资料导航
 
-本组织整理四川农业大学信息工程学院各专业、各学期期末复习资料（课件、笔记、实验与习题），按学期拆分仓库维护，方便按需查找与下载。
+整理四川农业大学信息工程学院各专业、各学期期末复习资料（课件、笔记、实验与习题），按学期拆分仓库维护，方便按需查找与下载。
 
 # 计算机科学与技术
 
@@ -9,7 +9,7 @@
 | **大二下** | [04-sicau-Sophomore-spring-exam](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam) | [01-数字图像处理](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/01-数字图像处理)、[02-数字逻辑](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/02-数字逻辑)、[03-概率论](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/03-概率论)、[04-毛概](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/04-毛概)、[05-汇编语言程序设计](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/05-汇编语言程序设计)、[06-计算机导论](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/06-计算机导论)、[07-面向对象程序设计C++](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/07-面向对象程序设计C%2B%2B)、[08-面向对象程序设计Java](https://github.com/GetLearned/04-sicau-Sophomore-spring-exam/tree/main/08-面向对象程序设计Java) |
 | **大三上** | [05-sicau-junior-fall-exam](https://github.com/GetLearned/05-sicau-junior-fall-exam) | [01-并行分布式计算](https://github.com/GetLearned/05-sicau-junior-fall-exam/tree/main/01-并行分布式计算)、[02-数据库原理技术](https://github.com/GetLearned/05-sicau-junior-fall-exam/tree/main/02-数据库原理技术)、[03-算法分析设计](https://github.com/GetLearned/05-sicau-junior-fall-exam/tree/main/03-算法分析设计)、[04-计算机图形学](https://github.com/GetLearned/05-sicau-junior-fall-exam/tree/main/04-计算机图形学)、[05-计算机组成原理](https://github.com/GetLearned/05-sicau-junior-fall-exam/tree/main/05-计算机组成原理) |
 | **大三下** | [06-sicau-junior-spring-exam](https://github.com/GetLearned/06-sicau-junior-spring-exam) | [01-习思](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/01-习思)、[02-软件工程](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/02-软件工程)、[03-操作系统](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/03-操作系统)、[04-人工智能导论](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/04-人工智能导论)、[05-信息安全技术](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/05-信息安全技术)、[06-高数2](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/06-高数2)、[07-微机原理与接口技术](https://github.com/GetLearned/06-sicau-junior-spring-exam/tree/main/07-微机原理与接口技术) |
-| **大四上** | [07-sicau-senior-fall-exam](https://github.com/GetLearned/07-sicau-senior-fall-exam) | [01-编译原理](https://github.com/GetLearned/07-sicau-senior-fall-exam/tree/main/01-编译原理)、[02-机器学习](https://github.com/GetLearned/07-sicau-senior-fall-exam/tree/main/02-机器学习)（持续更新） |
+| **大四上** | [07-sicau-senior-fall-exam](https://github.com/GetLearned/07-sicau-senior-fall-exam) | [01-编译原理](https://github.com/GetLearned/07-sicau-senior-fall-exam/tree/main/01-编译原理)、[02-机器学习](https://github.com/GetLearned/07-sicau-senior-fall-exam/tree/main/02-机器学习) |
 
 # 数据科学与大数据
 
