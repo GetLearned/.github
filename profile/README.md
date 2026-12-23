@@ -19,8 +19,6 @@
 
 > 待完善，欢迎同学补充资料或提交 PR。
 
-- [only-for-IoT-Engineering](https://github.com/GetLearned/only-for-IoT-Engineering)：物联网工程相关资料（持续补充中）
-
 # 如何按需下载
 
 单个学期仓库体积较大，直接整库 `git clone` 可能较慢或报错，推荐以下方式按需获取：
